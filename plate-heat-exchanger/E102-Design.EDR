@@ -1,0 +1,1342 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HTEdata FileSignature="AspenTech/EDR V15 (41.0.0.451)" Date="30-Jul-26" Time="4:31:24 PM" FileDescription="                                                                      Job No.\nCustomer:                                                    PO No.\nAddress:                                                       Proposal No.\nPlant Location:                                            Date:         Rev.\nService of Unit:                                            Item No.">
+  <application name="Aple">
+    <match>true</match>
+    <result>101</result>
+    <uomset>2</uomset>
+    <engineuomset>2</engineuomset>
+    <scalars type="input">
+      <scalar name="OptItemNum">
+        <uom></uom>
+        <value>0</value>
+        <source>User</source>
+      </scalar>
+      <scalar name="OptPathOffset">
+        <uom></uom>
+        <value>0</value>
+        <source>User</source>
+      </scalar>
+    </scalars>
+    <arrays type="input">
+      <array name="AllowablePressureDrop">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="0.5,1.5" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="ApplicationType">
+        <uom></uom>
+        <values>
+          <valueslist list="0,0" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="AspenPropertyMethod">
+        <uom></uom>
+        <values>
+          <valueslist list="39,39" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="CompositionSpecification">
+        <uom></uom>
+        <values>
+          <valueslist list="1,1" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="DBToBeUsed">
+        <uom></uom>
+        <values>
+          <valueslist list="4,4" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="EstimatedPressureDrop">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="0.5,1.5" />
+          <sourcelist list="User,User" />
+        </values>
+      </array>
+      <array name="FlashOption">
+        <uom></uom>
+        <values>
+          <valueslist list="4,4" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="FlowRate">
+        <uom>kg/s</uom>
+        <values>
+          <valueslist list="186.0791,523.3311" />
+          <sourcelist list="User,User" />
+        </values>
+      </array>
+      <array name="FluidName">
+        <uom></uom>
+        <values>
+          <valueslist list="43-&gt;44,119-&gt;120" />
+          <sourcelist list="User,User" />
+        </values>
+      </array>
+      <array name="FoulingResistance">
+        <uom>m2*K/W</uom>
+        <values>
+          <valueslist list="0.0002,0.0003" />
+          <sourcelist list="User,User" />
+        </values>
+      </array>
+      <array name="FreeWaterMethod">
+        <uom></uom>
+        <values>
+          <valueslist list="4,4" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="Heading">
+        <uom></uom>
+        <values>
+          <valueslist list="                                                                                                                                            Job No.,Customer:                                                    PO No.,Address:                                                       Proposal No.,Plant Location:                                            Date:         Rev.,Service of Unit:                                            Item No." />
+          <sourcelist list="User,User,User,User,User" />
+        </values>
+      </array>
+      <array name="InletMassQuality">
+        <uom></uom>
+        <values>
+          <valueslist list="0,0" />
+          <sourcelist list="User,User" />
+        </values>
+      </array>
+      <array name="InletPressure">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="4,5.51" />
+          <sourcelist list="User,User" />
+        </values>
+      </array>
+      <array name="InletTemperature">
+        <uom>C</uom>
+        <values>
+          <valueslist list="60,35" />
+          <sourcelist list="User,User" />
+        </values>
+      </array>
+      <array name="LiquidDensity" SizePerSet="24">
+        <uom>kg/m3</uom>
+        <stream streamnumber="1">
+          <values>
+            <valueslist list="970.8958,969.688,968.4778,967.2651,966.0496,964.8315,963.6108,962.3871,961.1609,959.9318,958.6999,957.465,,,,,,,,,,,,,970.8672,969.6592,968.4487,967.2356,966.02,964.8016,963.5805,962.3567,961.1302,959.9009,958.6686,957.4335" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+        <stream streamnumber="2">
+          <values>
+            <valueslist list="999.9141,999.5972,999.2801,998.9628,998.6453,998.3276,998.0099,997.6918,997.3739,997.0554,996.737,996.4184,,,,,,,,,,,,,999.8675,999.5505,999.2332,998.9158,998.5981,998.2805,997.9625,997.6446,997.3265,997.0079,996.6894,996.3707" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+      </array>
+      <array name="LiquidHTCMultiplier">
+        <uom></uom>
+        <values>
+          <valueslist list="1,1" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="LiquidMolecularWeight" SizePerSet="24">
+        <uom></uom>
+        <stream streamnumber="1">
+          <values>
+            <valueslist list="27.29413,27.29413,27.29413,27.29413,27.29413,27.29413,27.29413,27.29413,27.29413,27.29413,27.29413,27.29413,,,,,,,,,,,,,27.29413,27.29413,27.29413,27.29413,27.29413,27.29413,27.29413,27.29413,27.29413,27.29413,27.29413,27.29413" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+        <stream streamnumber="2">
+          <values>
+            <valueslist list="18.0151,18.0151,18.0151,18.0151,18.0151,18.0151,18.0151,18.0151,18.0151,18.0151,18.0151,18.0151,,,,,,,,,,,,,18.0151,18.0151,18.0151,18.0151,18.0151,18.0151,18.0151,18.0151,18.0151,18.0151,18.0151,18.0151" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+      </array>
+      <array name="LiquidSpecificHeat" SizePerSet="24">
+        <uom>kJ/(kg*K)</uom>
+        <stream streamnumber="1">
+          <values>
+            <valueslist list="3.604118,3.604475,3.60477,3.605013,3.605212,3.605375,3.605509,3.605621,3.605719,3.605808,3.605896,3.605989,,,,,,,,,,,,,3.604193,3.604549,3.604844,3.605087,3.605285,3.605447,3.605581,3.605693,3.60579,3.60588,3.605968,3.606059" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+        <stream streamnumber="2">
+          <values>
+            <valueslist list="4.226185,4.226298,4.22639,4.226458,4.226508,4.226533,4.226537,4.226524,4.226491,4.226437,4.226365,4.226273,,,,,,,,,,,,,4.226574,4.226687,4.22678,4.226847,4.226893,4.226918,4.226922,4.22691,4.226872,4.226821,4.226746,4.226658" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+      </array>
+      <array name="LiquidSurfaceTension" SizePerSet="24">
+        <uom>N/m</uom>
+        <stream streamnumber="1">
+          <values>
+            <valueslist list="0.07097597,0.07071966,0.07046308,0.07020625,0.06994914,0.06969173,0.06943401,0.069176,0.06891769,0.06865904,0.06840008,0.06814077,,,,,,,,,,,,,0.07097597,0.07071966,0.07046308,0.07020625,0.06994914,0.06969173,0.06943401,0.069176,0.06891769,0.06865904,0.06840008,0.06814077" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+        <stream streamnumber="2">
+          <values>
+            <valueslist list="0.07036497,0.07029241,0.07021982,0.07014722,0.07007458,0.07000192,0.06992923,0.06985652,0.06978378,0.069711,0.06963822,0.0695654,,,,,,,,,,,,,0.07036497,0.07029241,0.07021982,0.07014722,0.07007458,0.07000192,0.06992923,0.06985652,0.06978378,0.069711,0.06963822,0.0695654" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+      </array>
+      <array name="LiquidThermalConductivity" SizePerSet="24">
+        <uom>W/(m*K)</uom>
+        <stream streamnumber="1">
+          <values>
+            <valueslist list="0.5737393,0.5750161,0.5762721,0.5775071,0.5787218,0.5799155,0.5810885,0.5822411,0.5833728,0.5844839,0.5855746,0.5866446,,,,,,,,,,,,,0.5737393,0.5750161,0.576272,0.5775071,0.5787218,0.5799155,0.5810885,0.5822411,0.5833728,0.5844839,0.5855746,0.5866446" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+        <stream streamnumber="2">
+          <values>
+            <valueslist list="0.6250679,0.6256192,0.6261678,0.6267137,0.6272569,0.6277975,0.6283352,0.6288702,0.6294029,0.6299327,0.6304597,0.6309841,,,,,,,,,,,,,0.6250678,0.6256192,0.6261678,0.6267135,0.6272568,0.6277971,0.6283351,0.6288702,0.6294026,0.6299323,0.6304595,0.6309839" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+      </array>
+      <array name="LiquidViscosity" SizePerSet="24">
+        <uom>mPa*s</uom>
+        <stream streamnumber="1">
+          <values>
+            <valueslist list="1.989935,1.9331,1.878578,1.826246,1.775993,1.727715,1.681309,1.636686,1.593755,1.552437,1.512654,1.474333,,,,,,,,,,,,,1.989888,1.933053,1.878532,1.826201,1.77595,1.727671,1.681267,1.636644,1.593714,1.552397,1.512615,1.474294" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+        <stream streamnumber="2">
+          <values>
+            <valueslist list="0.7184913,0.7124896,0.7065674,0.7007233,0.694956,0.6892641,0.6836462,0.6781013,0.6726278,0.6672247,0.6618907,0.6566247,,,,,,,,,,,,,0.7184913,0.7124896,0.7065674,0.7007233,0.694956,0.6892641,0.6836462,0.6781013,0.6726278,0.6672247,0.6618907,0.6566247" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+      </array>
+      <array name="NumberOfCurves">
+        <uom></uom>
+        <values>
+          <valueslist list="2,2" />
+          <sourcelist list="User,User" />
+        </values>
+      </array>
+      <array name="NumberOfPointsOnCurve">
+        <uom></uom>
+        <values>
+          <valueslist list="7,5" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="OutletMassQuality">
+        <uom></uom>
+        <values>
+          <valueslist list="0,0" />
+          <sourcelist list="User,User" />
+        </values>
+      </array>
+      <array name="OutletTemperature">
+        <uom>C</uom>
+        <values>
+          <valueslist list="45,39.5835" />
+          <sourcelist list="User,User" />
+        </values>
+      </array>
+      <array name="OverwriteProperties">
+        <uom></uom>
+        <values>
+          <valueslist list="2,2" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="PressureDropInPorts">
+        <uom></uom>
+        <values>
+          <valueslist list="40,40" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="PressureDropMultiplier">
+        <uom></uom>
+        <values>
+          <valueslist list="1,1" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="PressureReference" SizePerSet="5">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="4,3.5,,,,5.51,4.01" />
+          <sourcelist list="User,User,Default,Default,Default,User,User" />
+        </values>
+      </array>
+      <array name="RecapVariables">
+        <uom></uom>
+        <values>
+          <valueslist list="arNumberPassHot,arNumberPassCold,arNumberChannelHot,arNumberChannelCold,arChevAngle,arPlateArea,arPortDiam,arHorizDist,arVertDist,arPlateDPHot,arPortDpHot,arPlateDPCold,arPortDpCold,arAreaRatio,arMaldDis,ProgramMode" />
+          <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User" />
+        </values>
+      </array>
+      <array name="ReviseForHeatBalance">
+        <uom></uom>
+        <values>
+          <valueslist list="5,5" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="Solubility">
+        <uom></uom>
+        <values>
+          <valueslist list="0,0" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="SpecificEnthalpy" SizePerSet="24">
+        <uom>kJ/kg</uom>
+        <stream streamnumber="1">
+          <values>
+            <valueslist list="0,4.916341,9.832682,14.74902,19.66536,24.5817,29.49803,34.41438,39.33073,44.24706,49.16341,54.07973,,,,,,,,,,,,,-0.02627347,4.890164,9.806604,14.72304,19.63948,24.55593,29.47235,34.38879,39.30524,44.22168,49.13812,54.05454" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+        <stream streamnumber="2">
+          <values>
+            <valueslist list="0,1.761075,3.52215,5.283225,7.0443,8.805375,10.56645,12.32752,14.0886,15.84967,17.61075,19.37182,,,,,,,,,,,,,-0.1352976,1.625938,3.387175,5.14841,6.909646,8.670881,10.43212,12.19335,13.95459,15.71583,17.47706,19.2383" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+      </array>
+      <array name="Temperature" SizePerSet="24">
+        <uom>C</uom>
+        <stream streamnumber="1">
+          <values>
+            <valueslist list="45,46.36,47.73,49.09,50.46,51.82,53.18,54.55,55.91,57.27,58.64,60,,,,,,,,,,,,,45,46.36,47.73,49.09,50.46,51.82,53.18,54.55,55.91,57.27,58.64,60" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+        <stream streamnumber="2">
+          <values>
+            <valueslist list="35,35.42,35.83,36.25,36.67,37.08,37.5,37.92,38.33,38.75,39.17,39.58,,,,,,,,,,,,,35,35.42,35.83,36.25,36.67,37.08,37.5,37.92,38.33,38.75,39.17,39.58" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+      </array>
+      <array name="TemperatureHigh">
+        <uom>C</uom>
+        <values>
+          <valueslist list="60,39.5835" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="TemperatureLow">
+        <uom>C</uom>
+        <values>
+          <valueslist list="45,35" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="TemperatureRangeOption">
+        <uom></uom>
+        <values>
+          <valueslist list="1,1" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="TwoPhaseHTCMultiplier">
+        <uom></uom>
+        <values>
+          <valueslist list="1,1" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="VaporHTCMultiplier">
+        <uom></uom>
+        <values>
+          <valueslist list="1,1" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="VaporMassFraction" SizePerSet="24">
+        <uom></uom>
+        <stream streamnumber="1">
+          <values>
+            <valueslist list="0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+        <stream streamnumber="2">
+          <values>
+            <valueslist list="0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0" />
+            <sourcelist list="User,User,User,User,User,User,User,User,User,User,User,User,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,Default,User,User,User,User,User,User,User,User,User,User,User,User" />
+          </values>
+        </stream>
+      </array>
+      <array name="VLECalculationMethod">
+        <uom></uom>
+        <values>
+          <valueslist list="1,1" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+      <array name="VLECalculationType">
+        <uom></uom>
+        <values>
+          <valueslist list="1,1" />
+          <sourcelist list="Default,Default" />
+        </values>
+      </array>
+    </arrays>
+    <scalars type="results">
+      <scalar name="AreaOfPlate">
+        <uom>m2</uom>
+        <value>3.62149</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="AreaRatio">
+        <uom></uom>
+        <value>1.019952</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ChevronAngle">
+        <uom>Degrees</uom>
+        <value>59.9990158</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="CompressedPlatePitch">
+        <uom>mm</uom>
+        <value>5.28</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="DensLiqInCS">
+        <uom>kg/m3</uom>
+        <value>999.9141</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="DensLiqInHS">
+        <uom>kg/m3</uom>
+        <value>957.465</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="DensLiqOutCS">
+        <uom>kg/m3</uom>
+        <value>996.3738</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="DensLiqOutHS">
+        <uom>kg/m3</uom>
+        <value>970.8815</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="DoubleBankingOption">
+        <uom></uom>
+        <value>0</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="DPratioCS">
+        <uom>-</uom>
+        <value>0.8754978</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="DPratioHS">
+        <uom>-</uom>
+        <value>0.4989944</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="EffSurfTotal">
+        <uom>m2</uom>
+        <value>626.5178</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="EquipCost">
+        <uom>Dollar(US)</uom>
+        <value>53333.28</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ExcessSurfDirty">
+        <uom>-</uom>
+        <value>1.9952</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ExchangerNumber">
+        <uom></uom>
+        <value>1</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ExchLMTD">
+        <uom>C</uom>
+        <value>14.59388</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="FoulingMargin">
+        <uom></uom>
+        <value>0</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="HorizontalPortCentreDistance">
+        <uom>mm</uom>
+        <value>650</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="HTCClean">
+        <uom>W/(m2*K)</uom>
+        <value>2563.84</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="HTCColdSide">
+        <uom>W/(m2*K)</uom>
+        <value>13174.59</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="HTCDirty">
+        <uom>W/(m2*K)</uom>
+        <value>1123.545</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="HTCHotSide">
+        <uom>W/(m2*K)</uom>
+        <value>3620.886</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="HTCMargin">
+        <uom>W/(m2*K)</uom>
+        <value>1123.545</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="HTCMultiplierCS">
+        <uom></uom>
+        <value>2</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="HTCMultiplierHS">
+        <uom></uom>
+        <value>2</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="HTCSpecifiedCS">
+        <uom></uom>
+        <value>2</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="HTCSpecifiedHS">
+        <uom></uom>
+        <value>2</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="HTCWall">
+        <uom>W/(m2*K)</uom>
+        <value>26343.01</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="MalDistribution">
+        <uom></uom>
+        <value>1</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="MTDCorrected">
+        <uom>C</uom>
+        <value>14.59388</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="NumberOfDesigns">
+        <uom></uom>
+        <value>5</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="NumberOfPlatesForArea">
+        <uom></uom>
+        <value>1</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="OptPathItemNum">
+        <uom></uom>
+        <value>7</value>
+        <source>User</source>
+      </scalar>
+      <scalar name="PackWeight">
+        <uom>kg</uom>
+        <value>3023.385</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PDMultiplierCS">
+        <uom></uom>
+        <value>2</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PDMultiplierHS">
+        <uom></uom>
+        <value>2</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PlateFlowWidth">
+        <uom>mm</uom>
+        <value>1070</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PlateGap">
+        <uom>mm</uom>
+        <value>4.68</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PlateGeometry">
+        <uom></uom>
+        <value>1</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PlateLength">
+        <uom>mm</uom>
+        <value>3804.57</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PlateMaterial">
+        <uom></uom>
+        <value>1</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PlatePerfMethodCS">
+        <uom></uom>
+        <value>0</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PlatePerfMethodHS">
+        <uom></uom>
+        <value>0</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PlatesPerExch">
+        <uom></uom>
+        <value>175</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PlatesTotal">
+        <uom></uom>
+        <value>175</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PlateThCond">
+        <uom>W/(m*K)</uom>
+        <value>15.83015</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PlateThickness">
+        <uom>mm</uom>
+        <value>0.6</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PlateWidth">
+        <uom>mm</uom>
+        <value>1070</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PortDiameter">
+        <uom>mm</uom>
+        <value>400</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PresDropCalcCS">
+        <uom>bar</uom>
+        <value>1.313247</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="PresDropCalcHS">
+        <uom>bar</uom>
+        <value>0.2494972</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ProgramMode">
+        <uom></uom>
+        <value>1</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ResCold">
+        <uom>m2*K/W</uom>
+        <value>7.590371E-05</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ResFoulCold">
+        <uom>m2*K/W</uom>
+        <value>0.0003</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ResFoulHot">
+        <uom>m2*K/W</uom>
+        <value>0.0002</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ResHot">
+        <uom>m2*K/W</uom>
+        <value>0.0002761755</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ResWall">
+        <uom>m2*K/W</uom>
+        <value>3.796073E-05</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="SpHtLiqInCS">
+        <uom>kJ/(kg*K)</uom>
+        <value>4.226184</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="SpHtLiqInHS">
+        <uom>kJ/(kg*K)</uom>
+        <value>3.605989</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="SpHtLiqOutCS">
+        <uom>kJ/(kg*K)</uom>
+        <value>4.226608</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="SpHtLiqOutHS">
+        <uom>kJ/(kg*K)</uom>
+        <value>3.604156</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="SurTenLiqInCS">
+        <uom>N/m</uom>
+        <value>0.07036497</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="SurTenLiqInHS">
+        <uom>N/m</uom>
+        <value>0.06814077</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="SurTenLiqOutCS">
+        <uom>N/m</uom>
+        <value>0.06956478</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="SurTenLiqOutHS">
+        <uom>N/m</uom>
+        <value>0.07097598</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ThCoLiqInCS">
+        <uom>W/(m*K)</uom>
+        <value>0.6250679</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ThCoLiqInHS">
+        <uom>W/(m*K)</uom>
+        <value>0.5866446</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ThCoLiqOutCS">
+        <uom>W/(m*K)</uom>
+        <value>0.6309885</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ThCoLiqOutHS">
+        <uom>W/(m*K)</uom>
+        <value>0.5737394</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="TotalHeatExchanged">
+        <uom>kW</uom>
+        <value>10071.98</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="TotalPackWeight">
+        <uom>kg</uom>
+        <value>6498.43</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="UnitCost">
+        <uom>Dollar(US)</uom>
+        <value>53333.28</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="VerticalPortCentreDistance">
+        <uom>mm</uom>
+        <value>3384.57</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ViscLiqInCS">
+        <uom>mPa*s</uom>
+        <value>0.7184913</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ViscLiqInHS">
+        <uom>mPa*s</uom>
+        <value>1.474333</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ViscLiqOutCS">
+        <uom>mPa*s</uom>
+        <value>0.6565799</value>
+        <source>Calculated</source>
+      </scalar>
+      <scalar name="ViscLiqOutHS">
+        <uom>mPa*s</uom>
+        <value>1.989912</value>
+        <source>Calculated</source>
+      </scalar>
+    </scalars>
+    <arrays type="results">
+      <array name="ApleMsg">
+        <uom></uom>
+        <values>
+          <valueslist list="Input Warning;1121;0;  523.331000; 12; 0.010000000; 12;  500.000000; 12; 0.000000000;  0;   202;     2;     2;   102;   202;     2;     2;   102;Total Mass flowrate      ;,Message;1860;0;-0.10068E+08; 14;  186.079100; 12;  318.150000; 11; 0.000000000;  0;     1;     0;     0;     0;     1;     0;     0;     0;,Message;1860;0; 0.10076E+08; 14;  523.331000; 12;  312.733500; 11; 0.000000000;  0;     2;     0;     0;     0;     2;     0;     0;     0;" />
+          <sourcelist list="Default,Default,Default" />
+          <textlist list=",," />
+        </values>
+      </array>
+      <array name="arAreaRatio">
+        <uom>-</uom>
+        <values>
+          <valueslist list="3.570734,1.516577,1.004902,1.019952,1.400821,,1.019952" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arAreaRatio2">
+        <uom>-</uom>
+        <values>
+          <valueslist list="2.327449,1.019952" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arChevAngle">
+        <uom>Degrees</uom>
+        <values>
+          <valueslist list="29.9995079,44.9992638,59.9990158,59.9990158,59.9990158,,59.9990158" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arDesignDisplayNumber">
+        <uom></uom>
+        <values>
+          <valueslist list="1,2,3,4,5,,4" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arFoulHTC">
+        <uom>W/(m2*K)</uom>
+        <values>
+          <valueslist list="5000,3333.333" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arFoulResistance">
+        <uom>m2*K/W</uom>
+        <values>
+          <valueslist list="0.0002,0.0003" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arHeatLoadCold">
+        <uom>kW</uom>
+        <values>
+          <valueslist list="10071.98,0,0,0,0,10071.98" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,,," />
+        </values>
+      </array>
+      <array name="arHeatLoadHot">
+        <uom>kW</uom>
+        <values>
+          <valueslist list="10071.98,0,0,0,0,10071.98" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,,," />
+        </values>
+      </array>
+      <array name="arHeatLoadPerCold">
+        <uom></uom>
+        <values>
+          <valueslist list="100,0,0,0,0,100" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,,," />
+        </values>
+      </array>
+      <array name="arHeatLoadPerHot">
+        <uom></uom>
+        <values>
+          <valueslist list="100,0,0,0,0,100" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,,," />
+        </values>
+      </array>
+      <array name="arHorizDist">
+        <uom>mm</uom>
+        <values>
+          <valueslist list="650,650,650,650,650,,650" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arInletPressure">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="4,5.51" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arInletTemperature">
+        <uom>C</uom>
+        <values>
+          <valueslist list="60,35" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arMaldDis">
+        <uom></uom>
+        <values>
+          <valueslist list="1,1,1,1,1,,1" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list="No,No,No,No,No,,No" />
+        </values>
+      </array>
+      <array name="arMassFlowRate">
+        <uom>kg/s</uom>
+        <values>
+          <valueslist list="186.0791,523.331" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arMaxDP">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="0.5,1.5" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arMaxPlateVel">
+        <uom>m/s</uom>
+        <values>
+          <valueslist list="0.4460934,1.205613" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arMaxPortVel">
+        <uom>m/s</uom>
+        <values>
+          <valueslist list="1.545929,4.178007" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arNumberChannelCold">
+        <uom></uom>
+        <values>
+          <valueslist list="374,156,124,87,94,,87" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arNumberChannelHot">
+        <uom></uom>
+        <values>
+          <valueslist list="374,156,124,87,94,,87" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arNumberExchangers">
+        <uom></uom>
+        <values>
+          <valueslist list="1,1,1,1,1,,1" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arNumberPassCold">
+        <uom></uom>
+        <values>
+          <valueslist list="1,1,1,1,1,,1" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arNumberPassHot">
+        <uom></uom>
+        <values>
+          <valueslist list="1,1,1,1,1,,1" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arOutletPressure">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="3.750503,4.196753" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arOutletTemperature">
+        <uom>C</uom>
+        <values>
+          <valueslist list="45,39.5835" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arPlateArea">
+        <uom>m2</uom>
+        <values>
+          <valueslist list="2.785762,2.785762,2.785762,3.62149,4.707937,,3.62149" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arPlateDPCold">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="1.321841,1.398758,0.5056729,1.244038,1.406961,,1.244038" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arPlateDPHot">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="0.2560188,0.2703422,0.09783352,0.2404386,0.2719698,,0.2404386" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arPortDiam">
+        <uom>mm</uom>
+        <values>
+          <valueslist list="400,400,400,400,400,,400" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arPortDpCold">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="0.1754279,0.09474585,0.08290262,0.06920889,0.07179959,,0.06920889" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arPortDpHot">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="0.02296151,0.01240115,0.01085101,0.009058656,0.00939775,,0.009058656" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arQualityIn">
+        <uom></uom>
+        <values>
+          <valueslist list="0,0" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arQualityOut">
+        <uom></uom>
+        <values>
+          <valueslist list="0,0" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arReqArea">
+        <uom>m2</uom>
+        <values>
+          <valueslist list="269.1865,614.2621,614.2621" />
+          <sourcelist list="Calculated,Calculated,Calculated" />
+          <textlist list=",," />
+        </values>
+      </array>
+      <array name="arResidenceTime">
+        <uom>Seconds</uom>
+        <values>
+          <valueslist list="9.002578,3.313949" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arResidenceVolume">
+        <uom>m3</uom>
+        <values>
+          <valueslist list="1.737522,1.737522" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arTotalArea">
+        <uom>m2</uom>
+        <values>
+          <valueslist list="2080.964,866.3719,688.0832,626.5178,880.3843,,626.5178" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arTotalDPCold">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="1.497269,1.493504,0.5885755,1.313247,1.47876,,1.313247" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arTotalDPHot">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="0.2789804,0.2827434,0.1086845,0.2494972,0.2813676,,0.2494972" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arURes">
+        <uom>m2*K/W</uom>
+        <values>
+          <valueslist list="0.00039004,0.00089004,0.00089004" />
+          <sourcelist list="Calculated,Calculated,Calculated" />
+          <textlist list=",," />
+        </values>
+      </array>
+      <array name="arVertDist">
+        <uom>mm</uom>
+        <values>
+          <valueslist list="2603.516,2603.516,2603.516,3384.57,4399.941,,3384.57" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="arWallStress">
+        <uom>N/m2</uom>
+        <values>
+          <valueslist list="12.78713,66.16107" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arWeight">
+        <uom>kg</uom>
+        <values>
+          <valueslist list="9947.76,4157.074,3307.066,3023.385,4246.85,,3023.385" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Default,Calculated" />
+          <textlist list=",,,,,," />
+        </values>
+      </array>
+      <array name="DPFrictionTotal">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="0.2404386,1.244038" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="DPPassPlateCold">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="1.244038" />
+          <sourcelist list="Calculated" />
+          <textlist list="" />
+        </values>
+      </array>
+      <array name="DPPassPlateHot">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="0.2404386" />
+          <sourcelist list="Calculated" />
+          <textlist list="" />
+        </values>
+      </array>
+      <array name="DPPassPortCold">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="0.06920889" />
+          <sourcelist list="Calculated" />
+          <textlist list="" />
+        </values>
+      </array>
+      <array name="DPPassPortHot">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="0.009058656" />
+          <sourcelist list="Calculated" />
+          <textlist list="" />
+        </values>
+      </array>
+      <array name="DPPlateTotal">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="0.2404386,1.244038" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="DPPortTotal">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="0.009058656,0.06920889" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="DPTotal">
+        <uom>bar</uom>
+        <values>
+          <valueslist list="0.2494972,1.313247" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="FlowPerExch">
+        <uom>kg/s</uom>
+        <values>
+          <valueslist list="186.0791,523.331" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="InletPortPoint">
+        <uom></uom>
+        <values>
+          <valueslist list="1,4" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="Fixed end: top,Fixed end: bottom" />
+        </values>
+      </array>
+      <array name="LiquidMassCold">
+        <uom>kg/s</uom>
+        <values>
+          <valueslist list="523.331,523.331" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="LiquidMassHot">
+        <uom>kg/s</uom>
+        <values>
+          <valueslist list="186.0791,186.0791" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="NumberofChannelsInPass1">
+        <uom></uom>
+        <values>
+          <valueslist list="87,87" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="NumberOfPasses">
+        <uom></uom>
+        <values>
+          <valueslist list="1,1" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="OutletPortPoint">
+        <uom></uom>
+        <values>
+          <valueslist list="4,1" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="Fixed end: bottom,Fixed end: top" />
+        </values>
+      </array>
+      <array name="PrLiqIn">
+        <uom>-</uom>
+        <values>
+          <valueslist list="9.062435,4.857834" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="PrLiqOut">
+        <uom>-</uom>
+        <values>
+          <valueslist list="12.50036,4.39803" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="ReLiqIn">
+        <uom>-</uom>
+        <values>
+          <valueslist list="2317.625,13375.07" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="ReLiqOut">
+        <uom>-</uom>
+        <values>
+          <valueslist list="1717.137,14636.25" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="TotalFlowArea">
+        <uom>m2</uom>
+        <values>
+          <valueslist list="0.4356612,0.4356612" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="TotalNumberChannels">
+        <uom></uom>
+        <values>
+          <valueslist list="87,87" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="TRCleanPercent">
+        <uom>-</uom>
+        <values>
+          <valueslist list="70.80698,0,9.732524,0,19.4605" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,," />
+        </values>
+      </array>
+      <array name="TRDirtyPercent">
+        <uom>-</uom>
+        <values>
+          <valueslist list="31.02956,22.4709,4.265059,33.70635,8.528124" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,," />
+        </values>
+      </array>
+      <array name="VaporMassCold">
+        <uom>kg/s</uom>
+        <values>
+          <valueslist list="0,0" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="VaporMassHot">
+        <uom>kg/s</uom>
+        <values>
+          <valueslist list="0,0" />
+          <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+    </arrays>
+    <objects>
+      <object name="AspenProperties1"></object>
+      <object name="COMThermoInfo1"></object>
+      <object name="COMThermoInfo2"></object>
+    </objects>
+  </application>
+</HTEdata>
